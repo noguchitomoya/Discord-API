@@ -1,0 +1,519 @@
+0 verbose cli /Users/shimizutomoya/.volta/tools/image/node/18.17.1/bin/node /Users/shimizutomoya/.volta/tools/image/node/18.17.1/bin/npm
+1 info using npm@9.6.7
+2 info using node@v18.17.1
+3 timing npm:load:whichnode Completed in 1ms
+4 timing config:load:defaults Completed in 4ms
+5 timing config:load:file:/Users/shimizutomoya/.volta/tools/image/node/18.17.1/lib/node_modules/npm/npmrc Completed in 3ms
+6 timing config:load:builtin Completed in 4ms
+7 timing config:load:cli Completed in 9ms
+8 timing config:load:env Completed in 1ms
+9 timing config:load:file:/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/.npmrc Completed in 1ms
+10 timing config:load:project Completed in 4ms
+11 timing config:load:file:/Users/shimizutomoya/.npmrc Completed in 3ms
+12 timing config:load:user Completed in 3ms
+13 timing config:load:file:/Users/shimizutomoya/.volta/tools/image/node/18.17.1/etc/npmrc Completed in 0ms
+14 timing config:load:global Completed in 1ms
+15 timing config:load:setEnvs Completed in 1ms
+16 timing config:load Completed in 30ms
+17 timing npm:load:configload Completed in 31ms
+18 timing npm:load:mkdirpcache Completed in 1ms
+19 timing npm:load:mkdirplogs Completed in 0ms
+20 verbose title npm install
+21 verbose argv "install" "--cache" "./tmp-npm-cache" "--prefer-offline"
+22 timing npm:load:setTitle Completed in 11ms
+23 timing config:load:flatten Completed in 7ms
+24 timing npm:load:display Completed in 10ms
+25 verbose logfile logs-max:10 dir:/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/tmp-npm-cache/_logs/2025-12-08T13_27_34_973Z-
+26 verbose logfile /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/tmp-npm-cache/_logs/2025-12-08T13_27_34_973Z-debug-0.log
+27 timing npm:load:logFile Completed in 30ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 86ms
+31 timing arborist:ctor Completed in 1ms
+32 timing idealTree:init Completed in 331ms
+33 timing idealTree:userRequests Completed in 0ms
+34 silly idealTree buildDeps
+35 silly fetch manifest tsx@^4.19.2
+36 silly logfile done cleaning log files
+37 timing arborist:ctor Completed in 0ms
+38 http fetch GET 200 https://registry.npmjs.org/tsx 216ms (cache miss)
+39 silly placeDep ROOT tsx@4.21.0 OK for: discord-reminder-bot@1.0.0 want: ^4.19.2
+40 silly fetch manifest esbuild@~0.27.0
+41 silly fetch manifest get-tsconfig@^4.7.5
+42 http fetch GET 200 https://registry.npmjs.org/esbuild 73ms (cache miss)
+43 http fetch GET 200 https://registry.npmjs.org/get-tsconfig 101ms (cache miss)
+44 timing idealTree:#root Completed in 352ms
+45 silly placeDep ROOT esbuild@0.27.1 OK for: tsx@4.21.0 want: ~0.27.0
+46 silly fetch manifest @esbuild/aix-ppc64@0.27.1
+47 silly fetch manifest @esbuild/android-arm@0.27.1
+48 silly fetch manifest @esbuild/android-arm64@0.27.1
+49 silly fetch manifest @esbuild/android-x64@0.27.1
+50 silly fetch manifest @esbuild/darwin-arm64@0.27.1
+51 silly fetch manifest @esbuild/darwin-x64@0.27.1
+52 silly fetch manifest @esbuild/freebsd-arm64@0.27.1
+53 silly fetch manifest @esbuild/freebsd-x64@0.27.1
+54 silly fetch manifest @esbuild/linux-arm@0.27.1
+55 silly fetch manifest @esbuild/linux-arm64@0.27.1
+56 silly fetch manifest @esbuild/linux-ia32@0.27.1
+57 silly fetch manifest @esbuild/linux-loong64@0.27.1
+58 silly fetch manifest @esbuild/linux-mips64el@0.27.1
+59 silly fetch manifest @esbuild/linux-ppc64@0.27.1
+60 silly fetch manifest @esbuild/linux-riscv64@0.27.1
+61 silly fetch manifest @esbuild/linux-s390x@0.27.1
+62 silly fetch manifest @esbuild/linux-x64@0.27.1
+63 silly fetch manifest @esbuild/netbsd-arm64@0.27.1
+64 silly fetch manifest @esbuild/netbsd-x64@0.27.1
+65 silly fetch manifest @esbuild/openbsd-arm64@0.27.1
+66 silly fetch manifest @esbuild/openbsd-x64@0.27.1
+67 silly fetch manifest @esbuild/openharmony-arm64@0.27.1
+68 silly fetch manifest @esbuild/sunos-x64@0.27.1
+69 silly fetch manifest @esbuild/win32-arm64@0.27.1
+70 silly fetch manifest @esbuild/win32-ia32@0.27.1
+71 silly fetch manifest @esbuild/win32-x64@0.27.1
+72 silly placeDep ROOT get-tsconfig@4.13.0 OK for: tsx@4.21.0 want: ^4.7.5
+73 silly fetch manifest resolve-pkg-maps@^1.0.0
+74 http fetch GET 200 https://registry.npmjs.org/@esbuild%2faix-ppc64 159ms (cache miss)
+75 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-arm 161ms (cache miss)
+76 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-s390x 195ms (cache miss)
+77 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-x64 201ms (cache miss)
+78 http fetch GET 200 https://registry.npmjs.org/@esbuild%2ffreebsd-arm64 371ms (cache miss)
+79 http fetch GET 200 https://registry.npmjs.org/@esbuild%2ffreebsd-x64 379ms (cache miss)
+80 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fnetbsd-arm64 389ms (cache miss)
+81 http fetch GET 200 https://registry.npmjs.org/resolve-pkg-maps 379ms (cache miss)
+82 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenharmony-arm64 386ms (cache miss)
+83 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenbsd-arm64 394ms (cache miss)
+84 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-riscv64 401ms (cache miss)
+85 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fnetbsd-x64 401ms (cache miss)
+86 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fsunos-x64 398ms (cache miss)
+87 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-arm64 399ms (cache miss)
+88 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fopenbsd-x64 402ms (cache miss)
+89 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-x64 400ms (cache miss)
+90 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fwin32-ia32 401ms (cache miss)
+91 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-mips64el 416ms (cache miss)
+92 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-ppc64 417ms (cache miss)
+93 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-ia32 418ms (cache miss)
+94 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fdarwin-arm64 424ms (cache miss)
+95 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-arm64 420ms (cache miss)
+96 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-arm 421ms (cache miss)
+97 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fdarwin-x64 425ms (cache miss)
+98 http fetch GET 200 https://registry.npmjs.org/@esbuild%2flinux-loong64 422ms (cache miss)
+99 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-arm64 475ms (cache miss)
+100 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fandroid-x64 754ms (cache miss)
+101 timing idealTree:node_modules/tsx Completed in 762ms
+102 silly placeDep ROOT @esbuild/aix-ppc64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+103 silly placeDep ROOT @esbuild/android-arm@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+104 silly placeDep ROOT @esbuild/android-arm64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+105 silly placeDep ROOT @esbuild/android-x64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+106 silly placeDep ROOT @esbuild/darwin-arm64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+107 silly placeDep ROOT @esbuild/darwin-x64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+108 silly placeDep ROOT @esbuild/freebsd-arm64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+109 silly placeDep ROOT @esbuild/freebsd-x64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+110 silly placeDep ROOT @esbuild/linux-arm@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+111 silly placeDep ROOT @esbuild/linux-arm64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+112 silly placeDep ROOT @esbuild/linux-ia32@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+113 silly placeDep ROOT @esbuild/linux-loong64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+114 silly placeDep ROOT @esbuild/linux-mips64el@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+115 silly placeDep ROOT @esbuild/linux-ppc64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+116 silly placeDep ROOT @esbuild/linux-riscv64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+117 silly placeDep ROOT @esbuild/linux-s390x@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+118 silly placeDep ROOT @esbuild/linux-x64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+119 silly placeDep ROOT @esbuild/netbsd-arm64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+120 silly placeDep ROOT @esbuild/netbsd-x64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+121 silly placeDep ROOT @esbuild/openbsd-arm64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+122 silly placeDep ROOT @esbuild/openbsd-x64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+123 silly placeDep ROOT @esbuild/openharmony-arm64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+124 silly placeDep ROOT @esbuild/sunos-x64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+125 silly placeDep ROOT @esbuild/win32-arm64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+126 silly placeDep ROOT @esbuild/win32-ia32@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+127 silly placeDep ROOT @esbuild/win32-x64@0.27.1 OK for: esbuild@0.27.1 want: 0.27.1
+128 timing idealTree:node_modules/esbuild Completed in 44ms
+129 timing idealTree:node_modules/@esbuild/aix-ppc64 Completed in 0ms
+130 timing idealTree:node_modules/@esbuild/android-arm Completed in 0ms
+131 timing idealTree:node_modules/@esbuild/android-arm64 Completed in 0ms
+132 timing idealTree:node_modules/@esbuild/android-x64 Completed in 0ms
+133 timing idealTree:node_modules/@esbuild/darwin-arm64 Completed in 0ms
+134 timing idealTree:node_modules/@esbuild/darwin-x64 Completed in 0ms
+135 timing idealTree:node_modules/@esbuild/freebsd-arm64 Completed in 0ms
+136 timing idealTree:node_modules/@esbuild/freebsd-x64 Completed in 0ms
+137 timing idealTree:node_modules/@esbuild/linux-arm Completed in 0ms
+138 timing idealTree:node_modules/@esbuild/linux-arm64 Completed in 0ms
+139 timing idealTree:node_modules/@esbuild/linux-ia32 Completed in 0ms
+140 timing idealTree:node_modules/@esbuild/linux-loong64 Completed in 0ms
+141 timing idealTree:node_modules/@esbuild/linux-mips64el Completed in 0ms
+142 timing idealTree:node_modules/@esbuild/linux-ppc64 Completed in 0ms
+143 timing idealTree:node_modules/@esbuild/linux-riscv64 Completed in 0ms
+144 timing idealTree:node_modules/@esbuild/linux-s390x Completed in 0ms
+145 timing idealTree:node_modules/@esbuild/linux-x64 Completed in 0ms
+146 timing idealTree:node_modules/@esbuild/netbsd-arm64 Completed in 0ms
+147 timing idealTree:node_modules/@esbuild/netbsd-x64 Completed in 0ms
+148 timing idealTree:node_modules/@esbuild/openbsd-arm64 Completed in 0ms
+149 timing idealTree:node_modules/@esbuild/openbsd-x64 Completed in 0ms
+150 timing idealTree:node_modules/@esbuild/openharmony-arm64 Completed in 0ms
+151 timing idealTree:node_modules/@esbuild/sunos-x64 Completed in 0ms
+152 timing idealTree:node_modules/@esbuild/win32-arm64 Completed in 0ms
+153 timing idealTree:node_modules/@esbuild/win32-ia32 Completed in 0ms
+154 timing idealTree:node_modules/@esbuild/win32-x64 Completed in 0ms
+155 silly placeDep ROOT resolve-pkg-maps@1.0.0 OK for: get-tsconfig@4.13.0 want: ^1.0.0
+156 timing idealTree:node_modules/get-tsconfig Completed in 6ms
+157 timing idealTree:node_modules/resolve-pkg-maps Completed in 0ms
+158 timing idealTree:buildDeps Completed in 1167ms
+159 timing idealTree:fixDepFlags Completed in 2ms
+160 timing idealTree Completed in 1512ms
+161 timing reify:loadTrees Completed in 1513ms
+162 timing reify:diffTrees Completed in 9ms
+163 silly reify moves {}
+164 timing reify:retireShallow Completed in 1ms
+165 timing reify:createSparse Completed in 3ms
+166 timing reify:loadBundles Completed in 0ms
+167 silly audit bulk request {
+167 silly audit   '@cspotcode/source-map-support': [ '0.8.1' ],
+167 silly audit   '@discordjs/builders': [ '1.13.1' ],
+167 silly audit   '@discordjs/collection': [ '1.5.3', '2.1.1' ],
+167 silly audit   '@discordjs/formatters': [ '0.6.2' ],
+167 silly audit   '@discordjs/rest': [ '2.6.0' ],
+167 silly audit   '@discordjs/util': [ '1.2.0' ],
+167 silly audit   '@discordjs/ws': [ '1.2.3' ],
+167 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+167 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+167 silly audit   '@jridgewell/trace-mapping': [ '0.3.9' ],
+167 silly audit   '@sapphire/async-queue': [ '1.5.5' ],
+167 silly audit   '@sapphire/shapeshift': [ '4.0.0' ],
+167 silly audit   '@sapphire/snowflake': [ '3.5.3' ],
+167 silly audit   '@tsconfig/node10': [ '1.0.12' ],
+167 silly audit   '@tsconfig/node12': [ '1.0.11' ],
+167 silly audit   '@tsconfig/node14': [ '1.0.3' ],
+167 silly audit   '@tsconfig/node16': [ '1.0.4' ],
+167 silly audit   '@types/node': [ '22.19.1' ],
+167 silly audit   '@types/strip-bom': [ '3.0.0' ],
+167 silly audit   '@types/strip-json-comments': [ '0.0.30' ],
+167 silly audit   '@types/ws': [ '8.18.1' ],
+167 silly audit   '@vladfrangu/async_event_emitter': [ '2.4.7' ],
+167 silly audit   acorn: [ '8.15.0' ],
+167 silly audit   'acorn-walk': [ '8.3.4' ],
+167 silly audit   anymatch: [ '3.1.3' ],
+167 silly audit   arg: [ '4.1.3' ],
+167 silly audit   'balanced-match': [ '1.0.2' ],
+167 silly audit   'base64-js': [ '1.5.1' ],
+167 silly audit   'better-sqlite3': [ '9.6.0' ],
+167 silly audit   'binary-extensions': [ '2.3.0' ],
+167 silly audit   bindings: [ '1.5.0' ],
+167 silly audit   bl: [ '4.1.0' ],
+167 silly audit   'brace-expansion': [ '1.1.12' ],
+167 silly audit   braces: [ '3.0.3' ],
+167 silly audit   buffer: [ '5.7.1' ],
+167 silly audit   'buffer-from': [ '1.1.2' ],
+167 silly audit   chokidar: [ '3.6.0' ],
+167 silly audit   chownr: [ '1.1.4' ],
+167 silly audit   'concat-map': [ '0.0.1' ],
+167 silly audit   'create-require': [ '1.1.1' ],
+167 silly audit   dayjs: [ '1.11.19' ],
+167 silly audit   'decompress-response': [ '6.0.0' ],
+167 silly audit   'deep-extend': [ '0.6.0' ],
+167 silly audit   'detect-libc': [ '2.1.2' ],
+167 silly audit   diff: [ '4.0.2' ],
+167 silly audit   'discord-api-types': [ '0.38.36' ],
+167 silly audit   'discord.js': [ '14.25.1' ],
+167 silly audit   dotenv: [ '16.6.1' ],
+167 silly audit   'dynamic-dedupe': [ '0.3.0' ],
+167 silly audit   'end-of-stream': [ '1.4.5' ],
+167 silly audit   'expand-template': [ '2.0.3' ],
+167 silly audit   'fast-deep-equal': [ '3.1.3' ],
+167 silly audit   'file-uri-to-path': [ '1.0.0' ],
+167 silly audit   'fill-range': [ '7.1.1' ],
+167 silly audit   'fs-constants': [ '1.0.0' ],
+167 silly audit   'fs.realpath': [ '1.0.0' ],
+167 silly audit   fsevents: [ '2.3.3' ],
+167 silly audit   'function-bind': [ '1.1.2' ],
+167 silly audit   'github-from-package': [ '0.0.0' ],
+167 silly audit   glob: [ '7.2.3' ],
+167 silly audit   'glob-parent': [ '5.1.2' ],
+167 silly audit   hasown: [ '2.0.2' ],
+167 silly audit   ieee754: [ '1.2.1' ],
+167 silly audit   inflight: [ '1.0.6' ],
+167 silly audit   inherits: [ '2.0.4' ],
+167 silly audit   ini: [ '1.3.8' ],
+167 silly audit   'is-binary-path': [ '2.1.0' ],
+167 silly audit   'is-core-module': [ '2.16.1' ],
+167 silly audit   'is-extglob': [ '2.1.1' ],
+167 silly audit   'is-glob': [ '4.0.3' ],
+167 silly audit   'is-number': [ '7.0.0' ],
+167 silly audit   lodash: [ '4.17.21' ],
+167 silly audit   'lodash.snakecase': [ '4.1.1' ],
+167 silly audit   'magic-bytes.js': [ '1.12.1' ],
+167 silly audit   'make-error': [ '1.3.6' ],
+167 silly audit   'mimic-response': [ '3.1.0' ],
+167 silly audit   minimatch: [ '3.1.2' ],
+167 silly audit   minimist: [ '1.2.8' ],
+167 silly audit   mkdirp: [ '1.0.4' ],
+167 silly audit   'mkdirp-classic': [ '0.5.3' ],
+167 silly audit   'napi-build-utils': [ '2.0.0' ],
+167 silly audit   'node-abi': [ '3.85.0' ],
+167 silly audit   'node-cron': [ '3.0.3' ],
+167 silly audit   'normalize-path': [ '3.0.0' ],
+167 silly audit   once: [ '1.4.0' ],
+167 silly audit   'path-is-absolute': [ '1.0.1' ],
+167 silly audit   'path-parse': [ '1.0.7' ],
+167 silly audit   picomatch: [ '2.3.1' ],
+167 silly audit   'prebuild-install': [ '7.1.3' ],
+167 silly audit   pump: [ '3.0.3' ],
+167 silly audit   rc: [ '1.2.8' ],
+167 silly audit   'readable-stream': [ '3.6.2' ],
+167 silly audit   readdirp: [ '3.6.0' ],
+167 silly audit   resolve: [ '1.22.11' ],
+167 silly audit   rimraf: [ '2.7.1' ],
+167 silly audit   'safe-buffer': [ '5.2.1' ],
+167 silly audit   semver: [ '7.7.3' ],
+167 silly audit   'simple-concat': [ '1.0.1' ],
+167 silly audit   'simple-get': [ '4.0.1' ],
+167 silly audit   'source-map': [ '0.6.1' ],
+167 silly audit   'source-map-support': [ '0.5.21' ],
+167 silly audit   string_decoder: [ '1.3.0' ],
+167 silly audit   'strip-bom': [ '3.0.0' ],
+167 silly audit   'strip-json-comments': [ '2.0.1' ],
+167 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+167 silly audit   'tar-fs': [ '2.1.4' ],
+167 silly audit   'tar-stream': [ '2.2.0' ],
+167 silly audit   'to-regex-range': [ '5.0.1' ],
+167 silly audit   'tree-kill': [ '1.2.2' ],
+167 silly audit   'ts-mixer': [ '6.0.4' ],
+167 silly audit   'ts-node': [ '10.9.2' ],
+167 silly audit   'ts-node-dev': [ '2.0.0' ],
+167 silly audit   tsconfig: [ '7.0.0' ],
+167 silly audit   tslib: [ '2.8.1' ],
+167 silly audit   'tunnel-agent': [ '0.6.0' ],
+167 silly audit   typescript: [ '5.9.3' ],
+167 silly audit   undici: [ '6.21.3' ],
+167 silly audit   'undici-types': [ '6.21.0' ],
+167 silly audit   'util-deprecate': [ '1.0.2' ],
+167 silly audit   uuid: [ '8.3.2' ],
+167 silly audit   'v8-compile-cache-lib': [ '3.0.1' ],
+167 silly audit   wrappy: [ '1.0.2' ],
+167 silly audit   ws: [ '8.18.3' ],
+167 silly audit   xtend: [ '4.0.2' ],
+167 silly audit   yn: [ '3.1.1' ],
+167 silly audit   tsx: [ '4.21.0' ],
+167 silly audit   esbuild: [ '0.27.1' ],
+167 silly audit   'get-tsconfig': [ '4.13.0' ],
+167 silly audit   '@esbuild/aix-ppc64': [ '0.27.1' ],
+167 silly audit   '@esbuild/android-arm': [ '0.27.1' ],
+167 silly audit   '@esbuild/android-arm64': [ '0.27.1' ],
+167 silly audit   '@esbuild/android-x64': [ '0.27.1' ],
+167 silly audit   '@esbuild/darwin-arm64': [ '0.27.1' ],
+167 silly audit   '@esbuild/darwin-x64': [ '0.27.1' ],
+167 silly audit   '@esbuild/freebsd-arm64': [ '0.27.1' ],
+167 silly audit   '@esbuild/freebsd-x64': [ '0.27.1' ],
+167 silly audit   '@esbuild/linux-arm': [ '0.27.1' ],
+167 silly audit   '@esbuild/linux-arm64': [ '0.27.1' ],
+167 silly audit   '@esbuild/linux-ia32': [ '0.27.1' ],
+167 silly audit   '@esbuild/linux-loong64': [ '0.27.1' ],
+167 silly audit   '@esbuild/linux-mips64el': [ '0.27.1' ],
+167 silly audit   '@esbuild/linux-ppc64': [ '0.27.1' ],
+167 silly audit   '@esbuild/linux-riscv64': [ '0.27.1' ],
+167 silly audit   '@esbuild/linux-s390x': [ '0.27.1' ],
+167 silly audit   '@esbuild/linux-x64': [ '0.27.1' ],
+167 silly audit   '@esbuild/netbsd-arm64': [ '0.27.1' ],
+167 silly audit   '@esbuild/netbsd-x64': [ '0.27.1' ],
+167 silly audit   '@esbuild/openbsd-arm64': [ '0.27.1' ],
+167 silly audit   '@esbuild/openbsd-x64': [ '0.27.1' ],
+167 silly audit   '@esbuild/openharmony-arm64': [ '0.27.1' ],
+167 silly audit   '@esbuild/sunos-x64': [ '0.27.1' ],
+167 silly audit   '@esbuild/win32-arm64': [ '0.27.1' ],
+167 silly audit   '@esbuild/win32-ia32': [ '0.27.1' ],
+167 silly audit   '@esbuild/win32-x64': [ '0.27.1' ],
+167 silly audit   'resolve-pkg-maps': [ '1.0.0' ]
+167 silly audit }
+168 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/win32-x64
+169 silly reify mark deleted [
+169 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/win32-x64'
+169 silly reify ]
+170 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/win32-ia32
+171 silly reify mark deleted [
+171 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/win32-ia32'
+171 silly reify ]
+172 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/win32-arm64
+173 silly reify mark deleted [
+173 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/win32-arm64'
+173 silly reify ]
+174 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/sunos-x64
+175 silly reify mark deleted [
+175 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/sunos-x64'
+175 silly reify ]
+176 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/openharmony-arm64
+177 silly reify mark deleted [
+177 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/openharmony-arm64'
+177 silly reify ]
+178 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/openbsd-x64
+179 silly reify mark deleted [
+179 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/openbsd-x64'
+179 silly reify ]
+180 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/openbsd-arm64
+181 silly reify mark deleted [
+181 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/openbsd-arm64'
+181 silly reify ]
+182 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/netbsd-x64
+183 silly reify mark deleted [
+183 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/netbsd-x64'
+183 silly reify ]
+184 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/netbsd-arm64
+185 silly reify mark deleted [
+185 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/netbsd-arm64'
+185 silly reify ]
+186 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-x64
+187 silly reify mark deleted [
+187 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-x64'
+187 silly reify ]
+188 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-s390x
+189 silly reify mark deleted [
+189 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-s390x'
+189 silly reify ]
+190 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-riscv64
+191 silly reify mark deleted [
+191 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-riscv64'
+191 silly reify ]
+192 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-ppc64
+193 silly reify mark deleted [
+193 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-ppc64'
+193 silly reify ]
+194 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-mips64el
+195 silly reify mark deleted [
+195 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-mips64el'
+195 silly reify ]
+196 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-loong64
+197 silly reify mark deleted [
+197 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-loong64'
+197 silly reify ]
+198 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-ia32
+199 silly reify mark deleted [
+199 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-ia32'
+199 silly reify ]
+200 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-arm64
+201 silly reify mark deleted [
+201 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-arm64'
+201 silly reify ]
+202 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-arm
+203 silly reify mark deleted [
+203 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/linux-arm'
+203 silly reify ]
+204 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/freebsd-x64
+205 silly reify mark deleted [
+205 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/freebsd-x64'
+205 silly reify ]
+206 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/freebsd-arm64
+207 silly reify mark deleted [
+207 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/freebsd-arm64'
+207 silly reify ]
+208 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/darwin-arm64
+209 silly reify mark deleted [
+209 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/darwin-arm64'
+209 silly reify ]
+210 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/android-x64
+211 silly reify mark deleted [
+211 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/android-x64'
+211 silly reify ]
+212 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/android-arm64
+213 silly reify mark deleted [
+213 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/android-arm64'
+213 silly reify ]
+214 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/android-arm
+215 silly reify mark deleted [
+215 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/android-arm'
+215 silly reify ]
+216 verbose reify failed optional dependency /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/aix-ppc64
+217 silly reify mark deleted [
+217 silly reify   '/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/node_modules/@esbuild/aix-ppc64'
+217 silly reify ]
+218 timing reifyNode:node_modules/@esbuild/win32-x64 Completed in 23ms
+219 timing reifyNode:node_modules/@esbuild/win32-ia32 Completed in 23ms
+220 timing reifyNode:node_modules/@esbuild/win32-arm64 Completed in 23ms
+221 timing reifyNode:node_modules/@esbuild/sunos-x64 Completed in 24ms
+222 timing reifyNode:node_modules/@esbuild/openharmony-arm64 Completed in 24ms
+223 timing reifyNode:node_modules/@esbuild/openbsd-x64 Completed in 24ms
+224 timing reifyNode:node_modules/@esbuild/openbsd-arm64 Completed in 23ms
+225 timing reifyNode:node_modules/@esbuild/netbsd-x64 Completed in 23ms
+226 timing reifyNode:node_modules/@esbuild/netbsd-arm64 Completed in 23ms
+227 timing reifyNode:node_modules/@esbuild/linux-x64 Completed in 23ms
+228 timing reifyNode:node_modules/@esbuild/linux-s390x Completed in 23ms
+229 timing reifyNode:node_modules/@esbuild/linux-riscv64 Completed in 23ms
+230 timing reifyNode:node_modules/@esbuild/linux-ppc64 Completed in 23ms
+231 timing reifyNode:node_modules/@esbuild/linux-mips64el Completed in 23ms
+232 timing reifyNode:node_modules/@esbuild/linux-loong64 Completed in 22ms
+233 timing reifyNode:node_modules/@esbuild/linux-ia32 Completed in 22ms
+234 timing reifyNode:node_modules/@esbuild/linux-arm64 Completed in 22ms
+235 timing reifyNode:node_modules/@esbuild/linux-arm Completed in 22ms
+236 timing reifyNode:node_modules/@esbuild/freebsd-x64 Completed in 22ms
+237 timing reifyNode:node_modules/@esbuild/freebsd-arm64 Completed in 22ms
+238 timing reifyNode:node_modules/@esbuild/darwin-arm64 Completed in 22ms
+239 timing reifyNode:node_modules/@esbuild/android-x64 Completed in 22ms
+240 timing reifyNode:node_modules/@esbuild/android-arm64 Completed in 22ms
+241 timing reifyNode:node_modules/@esbuild/android-arm Completed in 22ms
+242 timing reifyNode:node_modules/@esbuild/aix-ppc64 Completed in 22ms
+243 silly tarball no local data for @esbuild/darwin-x64@https://registry.npmjs.org/@esbuild/darwin-x64/-/darwin-x64-0.27.1.tgz. Extracting by manifest.
+244 silly tarball no local data for get-tsconfig@https://registry.npmjs.org/get-tsconfig/-/get-tsconfig-4.13.0.tgz. Extracting by manifest.
+245 silly tarball no local data for tsx@https://registry.npmjs.org/tsx/-/tsx-4.21.0.tgz. Extracting by manifest.
+246 silly tarball no local data for esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.27.1.tgz. Extracting by manifest.
+247 silly tarball no local data for resolve-pkg-maps@https://registry.npmjs.org/resolve-pkg-maps/-/resolve-pkg-maps-1.0.0.tgz. Extracting by manifest.
+248 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 219ms
+249 timing auditReport:getReport Completed in 234ms
+250 silly audit report {}
+251 timing auditReport:init Completed in 0ms
+252 timing reify:audit Completed in 237ms
+253 http fetch GET 200 https://registry.npmjs.org/resolve-pkg-maps/-/resolve-pkg-maps-1.0.0.tgz 222ms (cache miss)
+254 timing reifyNode:node_modules/resolve-pkg-maps Completed in 261ms
+255 http fetch GET 200 https://registry.npmjs.org/esbuild/-/esbuild-0.27.1.tgz 230ms (cache miss)
+256 timing reifyNode:node_modules/esbuild Completed in 266ms
+257 http fetch GET 200 https://registry.npmjs.org/get-tsconfig/-/get-tsconfig-4.13.0.tgz 235ms (cache miss)
+258 timing reifyNode:node_modules/get-tsconfig Completed in 268ms
+259 http fetch GET 200 https://registry.npmjs.org/tsx/-/tsx-4.21.0.tgz 253ms (cache miss)
+260 timing reifyNode:node_modules/tsx Completed in 288ms
+261 http fetch GET 200 https://registry.npmjs.org/@esbuild/darwin-x64/-/darwin-x64-0.27.1.tgz 1228ms (cache miss)
+262 timing reifyNode:node_modules/@esbuild/darwin-x64 Completed in 1259ms
+263 timing reify:unpack Completed in 1261ms
+264 timing reify:unretire Completed in 1ms
+265 timing build:queue Completed in 4ms
+266 timing build:link:node_modules/esbuild Completed in 3ms
+267 timing build:link:node_modules/tsx Completed in 2ms
+268 timing build:link Completed in 4ms
+269 info run esbuild@0.27.1 postinstall node_modules/esbuild node install.js
+270 info run esbuild@0.27.1 postinstall { code: 0, signal: null }
+271 timing build:run:postinstall:node_modules/esbuild Completed in 1404ms
+272 timing build:run:postinstall Completed in 1404ms
+273 timing build:deps Completed in 1412ms
+274 timing build Completed in 1412ms
+275 timing reify:build Completed in 1413ms
+276 timing reify:trash Completed in 2ms
+277 timing reify:save Completed in 44ms
+278 timing reify Completed in 4294ms
+279 silly ADD node_modules/resolve-pkg-maps
+280 silly ADD
+281 silly ADD
+282 silly ADD
+283 silly ADD
+284 silly ADD
+285 silly ADD
+286 silly ADD
+287 silly ADD
+288 silly ADD
+289 silly ADD
+290 silly ADD
+291 silly ADD
+292 silly ADD
+293 silly ADD
+294 silly ADD
+295 silly ADD
+296 silly ADD
+297 silly ADD
+298 silly ADD
+299 silly ADD
+300 silly ADD node_modules/@esbuild/darwin-x64
+301 silly ADD
+302 silly ADD
+303 silly ADD
+304 silly ADD
+305 silly ADD
+306 silly ADD node_modules/get-tsconfig
+307 silly ADD node_modules/esbuild
+308 silly ADD node_modules/tsx
+309 timing command:install Completed in 4307ms
+310 verbose exit 0
+311 timing npm Completed in 4602ms
+312 info ok

@@ -1,0 +1,73 @@
+0 verbose cli /Users/shimizutomoya/.volta/tools/image/node/18.17.1/bin/node /Users/shimizutomoya/.volta/tools/image/node/18.17.1/bin/npm
+1 info using npm@9.6.7
+2 info using node@v18.17.1
+3 timing npm:load:whichnode Completed in 1ms
+4 timing config:load:defaults Completed in 5ms
+5 timing config:load:file:/Users/shimizutomoya/.volta/tools/image/node/18.17.1/lib/node_modules/npm/npmrc Completed in 3ms
+6 timing config:load:builtin Completed in 4ms
+7 timing config:load:cli Completed in 9ms
+8 timing config:load:env Completed in 1ms
+9 timing config:load:file:/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/.npmrc Completed in 1ms
+10 timing config:load:project Completed in 4ms
+11 timing config:load:file:/Users/shimizutomoya/.npmrc Completed in 2ms
+12 timing config:load:user Completed in 3ms
+13 timing config:load:file:/Users/shimizutomoya/.volta/tools/image/node/18.17.1/etc/npmrc Completed in 0ms
+14 timing config:load:global Completed in 2ms
+15 timing config:load:setEnvs Completed in 1ms
+16 timing config:load Completed in 31ms
+17 timing npm:load:configload Completed in 31ms
+18 timing npm:load:mkdirpcache Completed in 1ms
+19 timing npm:load:mkdirplogs Completed in 0ms
+20 verbose title npm install
+21 verbose argv "install" "--cache" "./tmp-npm-cache" "--prefer-offline"
+22 timing npm:load:setTitle Completed in 3ms
+23 timing config:load:flatten Completed in 6ms
+24 timing npm:load:display Completed in 9ms
+25 verbose logfile logs-max:10 dir:/Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/tmp-npm-cache/_logs/2025-12-08T13_26_03_528Z-
+26 verbose logfile /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/tmp-npm-cache/_logs/2025-12-08T13_26_03_528Z-debug-0.log
+27 timing npm:load:logFile Completed in 29ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 79ms
+31 timing arborist:ctor Completed in 1ms
+32 timing idealTree:init Completed in 241ms
+33 timing idealTree:userRequests Completed in 0ms
+34 silly idealTree buildDeps
+35 silly fetch manifest tsx@^4.19.2
+36 silly logfile done cleaning log files
+37 timing arborist:ctor Completed in 0ms
+38 silly placeDep ROOT tsx@ OK for: discord-reminder-bot@1.0.0 want: ^4.19.2
+39 timing idealTree:#root Completed in 70077ms
+40 timing idealTree:node_modules/tsx Completed in 0ms
+41 timing idealTree:buildDeps Completed in 70079ms
+42 timing idealTree:fixDepFlags Completed in 2ms
+43 timing idealTree Completed in 70327ms
+44 timing command:install Completed in 70395ms
+45 verbose type system
+46 verbose stack FetchError: request to https://registry.npmjs.org/tsx failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+46 verbose stack     at ClientRequest.<anonymous> (/Users/shimizutomoya/.volta/tools/image/node/18.17.1/lib/node_modules/npm/node_modules/minipass-fetch/lib/index.js:130:14)
+46 verbose stack     at ClientRequest.emit (node:events:514:28)
+46 verbose stack     at TLSSocket.socketErrorListener (node:_http_client:501:9)
+46 verbose stack     at TLSSocket.emit (node:events:526:35)
+46 verbose stack     at emitErrorNT (node:internal/streams/destroy:151:8)
+46 verbose stack     at emitErrorCloseNT (node:internal/streams/destroy:116:3)
+46 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+47 verbose cwd /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API
+48 verbose Darwin 24.6.0
+49 verbose node v18.17.1
+50 verbose npm  v9.6.7
+51 error code ENOTFOUND
+52 error syscall getaddrinfo
+53 error errno ENOTFOUND
+54 error network request to https://registry.npmjs.org/tsx failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+55 error network This is a problem related to network connectivity.
+55 error network In most cases you are behind a proxy or have bad network settings.
+55 error network
+55 error network If you are behind a proxy, please make sure that the
+55 error network 'proxy' config is set properly.  See: 'npm help config'
+56 verbose exit 1
+57 timing npm Completed in 70750ms
+58 verbose unfinished npm timer reify 1765200363872
+59 verbose unfinished npm timer reify:loadTrees 1765200363936
+60 verbose code 1
+61 error A complete log of this run can be found in: /Users/shimizutomoya/210_プラグミング/practice/AI講座/4-2-2/Discord API/tmp-npm-cache/_logs/2025-12-08T13_26_03_528Z-debug-0.log
